@@ -1,0 +1,93 @@
+.github/ISSUE_TEMPLATE/checklist.md
+---
+name: Piper PA-28 Checklist
+about: Use this template to run through the full checklist for N4546R
+title: "[Checklist] Flight Prep"
+labels: checklist, flight
+assignees: captain-sambu
+---
+
+# Piper PA-28-140/180 Checklist (N4546R)
+
+<details>
+<summary>Pre-Flight</summary>
+
+- [ ] Fuel quantity checked  
+- [ ] Oil pressure normal  
+- [ ] Instruments set  
+- [ ] Radios tested  
+- [ ] Flaps set  
+- [ ] Doors latched  
+
+</details>
+
+<details>
+<summary>Engine Start</summary>
+
+- [ ] Mixture rich  
+- [ ] Master switch on  
+- [ ] Magnetos checked  
+- [ ] Throttle set  
+
+</details>
+
+<details>
+<summary>Before Takeoff</summary>
+
+- [ ] Trim set  
+- [ ] Flight controls free  
+- [ ] Run-up complete  
+- [ ] Radios set  
+
+</details>
+
+---
+
+✍️ **Notes:**  
+Add any observations or deviations here.
+## ⚡ Quick Reference Speeds (V-Speeds)
+
+- **Vx (Best Angle of Climb):** 65 KIAS  
+- **Vy (Best Rate of Climb):** 79 KIAS  
+- **Va (Maneuvering Speed):** 112 KIAS  
+- **Vne (Never Exceed):** 171 KIAS  
+- **Vs (Stall, Clean):** 55 KIAS  
+- **Vso (Stall, Landing Config):** 49 KIAS  
+
+---
+
+## 🚨 Emergency Procedures
+
+<details>
+<summary>Engine Failure (Takeoff Roll)</summary>
+
+- [ ] Throttle — IDLE  
+- [ ] Brakes — APPLY  
+- [ ] Mixture — IDLE CUT-OFF  
+- [ ] Magnetos — OFF  
+- [ ] Master — OFF  
+<details>
+<summary>Engine Failure (In Flight)</summary>
+
+- [ ] Airspeed — 80 KIAS  
+- [ ] Fuel Selector — SWITCH  
+- [ ] Mixture — RICH  
+- [ ] Carb Heat — ON  
+- [ ] Magnetos — CHECK  
+
+</details>
+
+<details>
+<summary>Electrical Fire (In Flight)</summary>
+
+- [ ] Master — OFF  
+- [ ] Vents — OPEN  
+- [ ] Cabin Heat — OFF  
+- [ ] Land ASAP  
+
+</details>
+
+---
+
+✍️ **Notes:**  
+Add any observations, deviations, or maintenance concerns here.
